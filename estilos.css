@@ -1,0 +1,167 @@
+h1 {
+  font-family: "Pacifico", cursive;
+  font-size: 50px;
+  color: #D2691E;
+  text-align: center;
+}
+
+h2 {
+  font-family: "Caveat", cursive;
+  font-size: 30px;
+  color: #00008B;
+}
+
+h3 {
+  font-family: "arial", sans-serif;
+  font-size: 25px;
+  color: #008B8B;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf0;
+  color: #0b2540;
+  line-height: 1.4;
+
+}
+
+
+.page-container {
+  max-width: 1100px;
+  margin: 18px auto;
+  padding: 18px;
+  background-color: rgba(255, 255, 255, 0.);
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 50px;
+  color: #D2691E;
+  text-align: center;
+  margin: 6px 0;
+}
+
+header h2 {
+  font-family: 'Caveat', cursive;
+  font-size: 30px;
+  color: #00008B;
+  text-align: center;
+  margin-top: 0;
+}
+
+
+.main-nav {
+  margin: 10px 0 20px 0;
+}
+
+.main-nav ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.main-nav ol li {
+  margin: 6px 0;
+}
+
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: gray;
+}
+
+a:hover {
+  color: red;
+  font-weight: bold;
+}
+
+a:active {
+  color: green;
+}
+
+
+.section-block {
+  margin-bottom: 20px;
+  padding: 12px;
+
+}
+
+
+.section-block h3 {
+  font-size: 25px;
+  color: #008B8B;
+  margin-top: 0;
+}
+
+p,
+li {
+  font-family: Arial, sans-serif;
+  margin-bottom: 12px, 50px;
+
+}
+
+
+ul {
+  padding-left: 1.2rem;
+}
+
+
+.table-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  width: 33%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: antiquewhite;
+  font-size: large;
+}
+
+th,
+td {
+  border: 2px solid brown;
+  padding: 10px;
+  text-align: left;
+
+}
+
+th {
+  background-color: antiquewhite;
+  font-weight: bold;
+
+}
+
+.footer p {
+  text-align: center;
+  margin: 18px 0 0;
+  font-size: 14px;
+}
+
+
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+.bloque-inferior {
+  margin-left: 10px;
+}
+
+.formlarios {
+  width: 100%;
+}
+
+label {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}

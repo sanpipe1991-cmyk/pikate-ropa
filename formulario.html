@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Formulario - Pikate</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body style="background-color: AntiqueWhite;">
+  <main>
+    <h1 style="font-size:25px; font-family:Arial; color:brown;
+    text-align: left;">Formulario de Información</h1>
+
+
+    <form action="formulario.php" method="post" enctype="multipart/form-data" style="width:100%;">
+
+
+      <fieldset style="border:1px solid #8B4513; padding:15px;">
+        <legend style="font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" ;>Sus Datos</legend>
+
+        <div>
+          <label for="nombre">Nombre y apellidos:</label>
+          <input type="text" id="nombre" name="nombre" maxlength="50">
+        </div>
+        <br>
+        <div>
+          <label for="contrasena">Contraseña:</label>
+          <input type="password" id="contrasena" name="contrasena" maxlength="8">
+        </div>
+        <br>
+        <div>
+          <label for="usuario">Usuario:</label>
+          <input type="text" id="usuario" value="anónimo" disabled>
+        </div>
+        <br>
+        <div>
+          <label>Nivel:</label><br>
+          <input type="radio" id="profesional" name="nivel" value="profesional"> <label
+            for="profesional">Profesional</label><br>
+          <br>
+          <input type="radio" id="nivel-avanzado" name="nivel" value="avanzado" checked> <label
+            for="nivel-avanzado">Avanzado</label><br>
+          <br>
+          <input type="radio" id="principiante" name="nivel" value="principiante"> <label
+            for="principiante">Principiante</label>
+        </div>
+
+      </fieldset>
+      <div class="bloque-inferior">
+        <br>
+        <div>
+          <label for="nacionalidad">Nacionalidad:</label>
+          <select id="nacionalidad" name="nacionalidad">
+            <option>España</option>
+            <option>México</option>
+            <option>Argentina</option>
+            <option>Colombia</option>
+            <option>Otro</option>
+          </select>
+
+
+        </div>
+        <br>
+        <div>
+          <label for="descripcion">Descripción:</label>
+          <textarea id="descripcion" name="descripcion" rows="4" cols="40"></textarea>
+        </div>
+        <br>
+        <div>
+          <input type="checkbox" id="info" name="info" checked>
+          <label for="info">Deseo recibir información sobre novedades y ofertas</label>
+        </div>
+        <br>
+        <div>
+          <input type="checkbox" id="acepto" name="acepto" required>
+          <label for="acepto">Declaro haber leído y aceptar las condiciones generales del programa y la normativa sobre
+            protección de datos</label>
+        </div>
+        <br>
+        <div>
+          <label for="foto">Adjuntar foto:</label>
+          <input type="file" id="foto" name="foto">
+        </div>
+        <br>
+        <div style="margin-top: 20px;">
+          <button type="submit">Enviar</button>
+          <button type="reset">Borrar datos</button>
+        </div>
+      </div>
+
+    </form>
+  </main>
+</body>
+
+</html>
