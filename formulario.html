@@ -18,7 +18,7 @@
 
 
       <fieldset style="border:1px solid #8B4513; padding:15px;">
-        <legend style="font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" ;>Sus Datos</legend>
+        <legend style="font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" ;>Tus datos</legend>
 
         <div>
           <label for="nombre">Nombre y apellidos:</label>
@@ -36,15 +36,15 @@
         </div>
         <br>
         <div>
-          <label>Nivel:</label><br>
+          <label>Tipo de cliente:</label><br>
           <input type="radio" id="profesional" name="nivel" value="profesional"> <label
-            for="profesional">Profesional</label><br>
+            for="profesional">Nuevo</label><br>
           <br>
           <input type="radio" id="nivel-avanzado" name="nivel" value="avanzado" checked> <label
-            for="nivel-avanzado">Avanzado</label><br>
+            for="nivel-avanzado">Avanzado (ya he comprado)</label><br>
           <br>
           <input type="radio" id="principiante" name="nivel" value="principiante"> <label
-            for="principiante">Principiante</label>
+            for="principiante">Solo estoy mirando</label>
         </div>
 
       </fieldset>
@@ -64,13 +64,13 @@
         </div>
         <br>
         <div>
-          <label for="descripcion">Descripción:</label>
+          <label for="descripcion">¿Qué prenda buscas?</label>
           <textarea id="descripcion" name="descripcion" rows="4" cols="40"></textarea>
         </div>
         <br>
         <div>
           <input type="checkbox" id="info" name="info" checked>
-          <label for="info">Deseo recibir información sobre novedades y ofertas</label>
+          <label for="info">Deseo recibir información sobre novedades y ofertas de Pikate</label>
         </div>
         <br>
         <div>
@@ -80,17 +80,18 @@
         </div>
         <br>
         <div>
-          <label for="foto">Adjuntar foto:</label>
+          <label for="foto">Sube una foto de tu estilo:</label>
           <input type="file" id="foto" name="foto">
         </div>
         <br>
         <div style="margin-top: 20px;">
           <button type="submit">Enviar</button>
-          <button type="reset">Borrar datos</button>
+          <button type="reset">Borrar</button>
         </div>
       </div>
 
     </form>
+    <p><a href="index.html">Volver a la tienda</a></p>
   </main>
 </body>
 
