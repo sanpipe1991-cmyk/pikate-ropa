@@ -31,7 +31,8 @@ body {
   max-width: 1100px;
   margin: 18px auto;
   padding: 18px;
-  background-color: rgba(255, 255, 255, 0.);
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
 }
 
 header h1 {
@@ -164,4 +165,8 @@ th {
 label {
   font-family: Arial, sans-serif;
   font-size: 18px;
+}
+/* Enlaces sin visitar en dorado oscuro, a juego con Pikate */
+a:link {
+  color: #B8860B;
 }
